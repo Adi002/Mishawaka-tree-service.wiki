@@ -1,0 +1,10 @@
+
+You could be a seasoned horticulturist, floriculturist, arborist having widespread experience of landscaping, farming, cultivating, and harvesting or could be a passionate domestic gardener with consummate gardening skills. However, despite having the knowhow and experience, you often are at your wits’ end when it comes to getting rid of unwieldy trees for the sake of maintaining the landscape or garden. 
+
+More often than not, when you need to clear and landscape a specific area, you may find it incredibly backbreaking to uproot giant sequoias or redwoods or even their stumps with the equipment you have. Then again, shearing treetops, pruning large and thick branches, and chopping low hanging stems, are quite harrowing, to say the least. Would you not have it much easier in keeping your backyard or large estate spic and span if you received professional help and service? 
+
+Welcome to [Dougs Mishawaka Tree Service](http://www.mishawakatreeservice.com/). We are one of the most experienced tree service providers in Indiana and are specialists when it comes to tree cutting, planting, crown reduction, crowning, cabling, bracing, stump removal and grinding, and bush trimming. We employ seasoned and skilled arborists who go out of the way to provide the best possible assistance with regards to cutting, trimming, and hedging trees as well as taking good care of foliage. At the same time, the tree service provider owns the entire range of small, medium-sized, and heavy duty equipment which the firm is ready to press into service on a short notice.
+
+Dougs Mishawaka Tree Service stocks an array of shears, pruners, pole saws, chainsaws, bucket trucks, and tree chippers which are taken advantage of for offering all round landscaping services. Apart from the regular jobs, we also provide emergency service, storm damage cleanup, land clearing, lot clearing, wood chipping, injecting sprays, lightening control systems installation, tree sapling care, and fertilization. Our tree services rates are amongst the most competitive in Indiana.
+
+
